@@ -1,0 +1,6 @@
+docs/
+*.csv
+.directory
+locgkh
+*.o
+build/
